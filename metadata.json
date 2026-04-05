@@ -1,0 +1,7 @@
+{
+  "name": "CYBERNETT",
+  "description": "A cutting-edge technology and AI solutions company website featuring advanced Gemini-powered tools, secure Firebase integration, and real-time support.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
